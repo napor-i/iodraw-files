@@ -5,7 +5,7 @@
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="pif_zhWFmzt8Vb0ux2Js-0" value="开始" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="165" y="530" width="92" height="49" as="geometry" />
+          <mxGeometry x="165.5" y="530" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="pif_zhWFmzt8Vb0ux2Js-1" value="加载 Iris 数据集，构建输入矩阵 X 与真值 T" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="94" y="629" width="234" height="84" as="geometry" />
