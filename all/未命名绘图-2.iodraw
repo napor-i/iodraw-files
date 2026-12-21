@@ -74,6 +74,85 @@
         <mxCell id="g7ZOI3NJ0s3G_LltZMTe-20" value="1" style="rounded=1;whiteSpace=wrap;html=1;shadow=0;strokeWidth=1;spacing=6;spacingTop=-4;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
           <mxGeometry x="215" y="480" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-0" value="开始" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="165" y="530" width="92" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-1" value="加载 Iris 数据集，构建输入矩阵 X 与真值 T" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="94" y="629" width="234" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-2" value="初始化权值 W、学习率 lr、迭代上限 1000" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="100" y="763" width="222" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-3" value="计算净输入并经 sign 得预测值 Y" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="109" y="879" width="205" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-4" value="计算误差 E = T - Y，批量更新 W" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="52" y="995" width="175" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-5" value="重新计算更新后输出 Y" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="30" y="1134" width="218" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-6" value="是否满足 Y == T .all 或达到最大轮次?" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="107" y="1233" width="208" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-7" value="输出收敛 epoch、最终权值 W，预测并绘图" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="85" y="1513" width="252" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-8" value="结束" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="165" y="1629" width="92" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-9" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="pif_zhWFmzt8Vb0ux2Js-0" target="pif_zhWFmzt8Vb0ux2Js-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-10" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="pif_zhWFmzt8Vb0ux2Js-1" target="pif_zhWFmzt8Vb0ux2Js-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-11" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="pif_zhWFmzt8Vb0ux2Js-2" target="pif_zhWFmzt8Vb0ux2Js-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-12" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.3;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="pif_zhWFmzt8Vb0ux2Js-3" target="pif_zhWFmzt8Vb0ux2Js-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="139" y="970" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-13" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="pif_zhWFmzt8Vb0ux2Js-4" target="pif_zhWFmzt8Vb0ux2Js-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-14" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.22;entryY=0;rounded=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="pif_zhWFmzt8Vb0ux2Js-5" target="pif_zhWFmzt8Vb0ux2Js-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="139" y="1208" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-15" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.78;exitY=0;entryX=0.7;entryY=1;rounded=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="pif_zhWFmzt8Vb0ux2Js-6" target="pif_zhWFmzt8Vb0ux2Js-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="283" y="1208" />
+              <mxPoint x="283" y="970" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-16" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="pif_zhWFmzt8Vb0ux2Js-6" target="pif_zhWFmzt8Vb0ux2Js-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pif_zhWFmzt8Vb0ux2Js-17" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="pif_zhWFmzt8Vb0ux2Js-7" target="pif_zhWFmzt8Vb0ux2Js-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
